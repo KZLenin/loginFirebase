@@ -16,4 +16,9 @@ export class AuthService {
   get user() {
     return this.afAuth.authState;
   }
+
+  register(email: string, password: string) {
+  return this.afAuth.createUserWithEmailAndPassword(email, password);
+}
+
 }
